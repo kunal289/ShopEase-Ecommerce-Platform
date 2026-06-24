@@ -1,0 +1,25 @@
+# Node Modules
+node_modules/
+
+# React Build
+build/
+dist/
+
+# Environment Files
+.env
+.env.local
+
+# Java
+target/
+*.class
+
+# IDE Files
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
